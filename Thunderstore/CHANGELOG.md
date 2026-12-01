@@ -1,3 +1,6 @@
+## 0.7.80
+![version](https://tenor.com/view/silly-silly-cat-stupid-cat-stupid-eat-gif-12751740550936574689)
+
 ## 0.7.8
 - Changed starting timer to 240s (4 minutes) to match vanilla's new starting timer<br>
 For those that have a config prior to the Nov 30th update, you'll need to edit the startingTimer to reflect the change (or delete & regen config, either works)<br>
