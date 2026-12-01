@@ -1,7 +1,7 @@
 ## 0.7.8
 - Changed starting timer to 240s (4 minutes) to match vanilla's new starting timer<br>
 For those that have a config prior to the Nov 30th update, you'll need to edit the startingTimer to reflect the change (or delete & regen config, either works)<br>
-<img src="https://raw.githubusercontent.com/ShandoVK/ConfigurableTrials/refs/heads/main/Images/Look%20ma%2C%20a%20metronome!.png" alt="IS THAT A METRONOME" width="100%"><br>
+<img src="https://raw.githubusercontent.com/ShandoVK/ConfigurableTrials/refs/heads/main/Images/defaultTimer.png" alt="1.5.1 timer" width="100%"><br>
 
 - Blacklisted all the hexes that effectively do nothing to hinder the player within a trial.<br>
 be evil
