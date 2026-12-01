@@ -1,5 +1,13 @@
+## 0.7.8
+- Changed starting timer to 240s (4 minutes) to match vanilla's new starting timer<br>
+For those that have a config prior to the Nov 30th update, you'll need to edit the startingTimer to reflect the change (or delete & regen config, either works)<br>
+<img src="https://raw.githubusercontent.com/ShandoVK/ConfigurableTrials/refs/heads/main/Images/Look%20ma%2C%20a%20metronome!.png" alt="IS THAT A METRONOME" width="100%"><br>
+
+- Blacklisted all the hexes that effectively do nothing to hinder the player within a trial.<br>
+be evil
+
 ## 0.7.77
-- Hotfix to the selector method to fix it bricking Scrappers & making Command selection options microscopic<br>
+- Hotfix to the trial start selector method to prevent it from bricking scrappers & making other selector windows offensively tiny<br>
 oops
 
 ## 0.7.7
@@ -9,8 +17,7 @@ This should help trying to find items for those doing trials much later in a run
 - Remove hexes from the selector at the start of a trial
 
 ## 0.7.6
-- Actually added Void Lunar tier this time<br>
-![typo](https://media1.tenor.com/m/8tZ2c4_L4-cAAAAC/cat-laptop.gif)<br>
+- Actually added Void Lunar tier this time
 
 ## 0.7.5
 - Added different reward modes for items you get for finishing a trial<br>
